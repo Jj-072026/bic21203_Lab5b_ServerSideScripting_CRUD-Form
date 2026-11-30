@@ -1,0 +1,168 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eef4ff;
+    margin: 0;
+    padding: 30px 15px;
+    color: #24324a;
+}
+
+.container {
+    width: 100%;
+    max-width: 400px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.08);
+}
+
+.container.wide {
+    max-width: 850px;
+    overflow-x: auto;
+}
+
+h2 {
+    text-align: center;
+    color: #2454a6;
+    margin-top: 0;
+    margin-bottom: 25px;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 6px;
+    font-weight: bold;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+input:focus,
+select:focus {
+    outline: 2px solid #93b8ff;
+}
+
+input[readonly] {
+    background-color: #f1f5f9;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 20px;
+    border: none;
+    border-radius: 6px;
+    background-color: #386dcc;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #2454a6;
+}
+
+a {
+    color: #2454a6;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+p {
+    line-height: 1.5;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 25px;
+}
+
+th,
+td {
+    padding: 12px;
+    border: 1px solid #dce4ef;
+    text-align: left;
+}
+
+th {
+    background-color: #386dcc;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background-color: #f5f8ff;
+}
+
+.actions {
+    white-space: nowrap;
+}
+
+.update-btn,
+.delete-btn,
+.logout {
+    display: inline-block;
+    width: auto;
+    padding: 8px 12px;
+    margin: 3px;
+    border-radius: 5px;
+    color: white;
+    font-size: 14px;
+    border: none;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.update-btn {
+    background-color: #388e66;
+}
+
+.delete-btn {
+    background-color: #dc4c64;
+}
+
+.delete-btn:hover {
+    background-color: #b83249;
+}
+
+.logout {
+    background-color: #64748b;
+}
+
+.inline-form {
+    display: inline;
+}
+
+.success {
+    background-color: #e5f7ec;
+    color: #237a42;
+    padding: 12px;
+    border-radius: 6px;
+}
+
+.error {
+    background-color: #ffe8e8;
+    color: #b91c1c;
+    padding: 12px;
+    border-radius: 6px;
+}
+
+.cancel {
+    display: block;
+    text-align: center;
+    margin-top: 15px;
+}
